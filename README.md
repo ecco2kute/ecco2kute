@@ -11,7 +11,7 @@
 $\color{#e17da8}{\text{ari}}$ $\color{#4ad2da}{\text{z𐐫𝗻𐐼ִ}}$   ⠀ ⠀<img src="https://files.catbox.moe/makb8i.png" width="100" <br> <br>
 ⠀ ⠀ ⠀ ⠀♱ ⠀⢏⢢⣀⡔⡹⠀ .˚❆ .˚ $\color{#4ad2da}{\text{so kold u get 𝘀𝘆𝗰ck}}$ <img src="https://files.catbox.moe/lr28ww.gif" width="10"
    </tr>
-     
+     <br>
   <table>
     <tr>
       <td>
