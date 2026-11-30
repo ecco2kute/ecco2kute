@@ -19,6 +19,7 @@ $\color{#e17da8}{\text{ari}}$ $\color{#4ad2da}{\text{z𐐫𝗻𐐼ִ}}$   ⠀ �
        <div align="center">
        <details>
   <summary> ㅤ♡ </summary>
+         <br>
        bully , dg , girledm , overwatch , deadlock <br>
          i love bladee and <br> ecco2k and yung lean <br> and thaiboy and yung <br> sherman and <br> whitearmor and and and 
        </p>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
